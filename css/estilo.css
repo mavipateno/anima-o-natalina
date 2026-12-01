@@ -4,9 +4,7 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+
 
 body {
     font-family: 'Montserrat', sans-serif;
@@ -26,13 +24,12 @@ body {
     min-height: 100vh;
 
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /*deixa os elementos em coluna, verticalmente.*/
 
     align-items: center;
 
     position: relative;
 
-    overflow: hidden;
 }
 
 
@@ -46,8 +43,6 @@ header {
     padding-top: 70px;
 
     position: relative;
-
-    z-index: 2;
 }
 
 .ifsp {
@@ -56,8 +51,6 @@ header {
     font-size: 18px;
 
     font-weight: bold;
-
-    letter-spacing: 4px;
 }
 
 h1 {
@@ -75,11 +68,9 @@ h1 {
 .subtitulo {
     width: 90%;
 
-    max-width: 550px;
+    max-width: 550px;/*largura maxima*/
 
-    margin: 20px auto;
-
-    line-height: 1.7;
+    margin: 20px auto;/*margem em cima e em baixo e centraliza o elemento horizontalmente*/
 
     color: rgba(255, 255, 255, 0.85);
 }
@@ -154,7 +145,7 @@ main {
 @keyframes cair {
 
     0% {
-        transform: translateY(-20px) rotate(0deg);
+        transform: translateY(-20px) rotate(0deg);/*começa a 20 pixels a cima*/
 
         opacity: 0;
     }
@@ -185,7 +176,7 @@ main {
 
     /* Animação 3 */
     animation:
-        brilhar 2s ease-in-out infinite;
+        brilhar 2s ease-in-out /**faz a animação começar devagar, ir rapido e desacelerar depois*/infinite;
 }
 
 
@@ -194,9 +185,9 @@ main {
 @keyframes brilhar {
 
     0% {
-        transform: scale(1);
+        transform: scale(1);/*,muda o tamanho, tamanho normal*/
 
-        opacity: 0.5;
+        opacity: 0.5;/*opacidade*/
     }
 
     50% {
